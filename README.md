@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey there! 👋
 
 <!--
 **afsarness/afsarness** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I am Afsar, and I am a high-school Student, a Graphics Designer, as well as a learning programmer.
+I am currently learning HTML, CSS, JS, and Python.
+
+The areas in programming I would like to work in are:
+- Web Development
+- Game Development
+- Software Development
